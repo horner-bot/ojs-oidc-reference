@@ -1,0 +1,11 @@
+{
+  "name": "ojs",
+  "main": "dist/server.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "DATA_PATH": "/mnt/data/ojs-state.json",
+    "OIDC_ISSUER": "https://ojs.os.mieweb.org/idp",
+    "OIDC_AUDIENCE": "https://ojs.os.mieweb.org",
+    "ENABLE_MOCK_IDP": "true"
+  }
+}

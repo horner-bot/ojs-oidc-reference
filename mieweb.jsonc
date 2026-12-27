@@ -1,0 +1,8 @@
+{
+  "targets": {
+    "mieweb": {
+      "instanceUrl": "https://manager.os.mieweb.org",
+      "siteId": 1
+    }
+  }
+}

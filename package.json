@@ -1,0 +1,28 @@
+{
+  "name": "ojs-oidc-reference",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open Job Spec (OJS) reference implementation with mandatory OIDC human ownership, RFC 8693 token exchange, and SCIM 2.0 offboarding",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "node test/e2e.mjs",
+    "test:live": "TARGET_URL=https://ojs.os.mieweb.org node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@openjobspec/sdk": "file:./vendor/openjobspec-sdk-0.5.0.tgz",
+    "express": "^4.21.2",
+    "jose": "^5.9.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
