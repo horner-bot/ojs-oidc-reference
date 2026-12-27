@@ -5,6 +5,9 @@ Reference implementation of the **Open Job Spec (OJS)** with **mandatory OIDC hu
 - **Live deployment:** [https://ojs.os.mieweb.org](https://ojs.os.mieweb.org)
 - **OJS SDK:** Wraps the official `@openjobspec/sdk` v0.5.0 (`openjobspec/ojs-js-sdk`)
 - **Cluster:** MIE OpenSource Proxmox LXC cluster (`manager.os.mieweb.org`, site `1`)
+- **Companion RFCs:**
+  - [RFC-0015: Mandatory Human Ownership & Offboarding Lifecycle](docs/rfcs/RFC-0015-mandatory-human-owner.md)
+  - [RFC-0015 Companion: OIDC Identity Binding for Job Ownership](docs/rfcs/RFC-0015-oidc-identity-binding.md)
 
 ---
 
